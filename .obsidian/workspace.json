@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ethical-Hacking-Fundamentals/2.2_NIST CSF 2.0, PTES, and OWASP WSTG - Briefings.md",
+                "file": "Ethical-Hacking-Fundamentals/2.5_OWASP WSTG Framework.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.2_NIST CSF 2.0, PTES, and OWASP WSTG - Briefings"
+              "title": "2.5_OWASP WSTG Framework"
             }
           }
         ]
@@ -188,10 +188,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "972252c421679a53",
+  "active": "7eb84072a70aa17b",
   "lastOpenFiles": [
-    "Ethical-Hacking-Fundamentals/2.1_Methodologies of Engagement.md",
+    "Ethical-Hacking-Fundamentals/2.4_PTES Methodology.md",
+    "Ethical-Hacking-Fundamentals/2.5_OWASP WSTG Framework.md",
     "Ethical-Hacking-Fundamentals/2.2_NIST CSF 2.0, PTES, and OWASP WSTG - Briefings.md",
+    "Ethical-Hacking-Fundamentals/2.1_Methodologies of Engagement.md",
+    "Ethical-Hacking-Fundamentals/2.3_NIST CSF 2.0 Framework.md",
     "Ethical-Hacking-Fundamentals/1.3_Cybersecurity Roles - Penetration Tester, Red Teamer, & Security Researcher.md",
     "Ethical-Hacking-Fundamentals/1.2_Ethical Hacking vs Black Hat Hacking vs Grey Hat Hacking.md",
     "Ethical-Hacking-Fundamentals/1.1_What Is Cybersecurity and Why It Matters.md",
