@@ -19,10 +19,10 @@ The publications aim to provide:
 - Offensive and defensive security insights.
 
 ## Publication Identity
-**— 🦅 Cyber Phantom** 
-*🧠 Learn | Build | Protect* 
-*💻 Code | Secure | Defend* 
-*☢️ Growth | Development | Empowerment* 
+**— 🦅 Cyber Phantom**  
+*🧠 Learn | Build | Protect*  
+*💻 Code | Secure | Defend*  
+*☢️ Growth | Development | Empowerment*  
 
 ---
 
