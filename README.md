@@ -8,7 +8,7 @@ This repository serves as a centralized collection of technical write-ups coveri
 
 | Category | Description |
 |---|---|
-| [Offensive Security](Offensive-Security/README.md) | Penetration testing, ethical hacking, vulnerability assessment, and exploitation techniques. |
+| [Offensive Security](Ethical-Hacking-Fundamentals/README.md) | Penetration testing, ethical hacking, vulnerability assessment, and exploitation techniques. |
 
 ## Scope
 
