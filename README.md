@@ -6,14 +6,12 @@ This repository serves as a centralized collection of technical write-ups coveri
 
 ## Categories
 
-| Category | Description |
-|---|---|
-| [Offensive Security](Ethical-Hacking-Fundamentals/README.md) | Penetration testing, ethical hacking, vulnerability assessment, and exploitation techniques. |
+| Category                                                               | Description                                                                                  |
+| ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [Ethical Hacking Fundamentals](Ethical-Hacking-Fundamentals/README.md) | Penetration testing, ethical hacking, vulnerability assessment, and exploitation techniques. |
 
 ## Scope
-
 The publications aim to provide:
-
 - Practical cybersecurity knowledge and technical guidance.
 - Research-based articles and tutorials.
 - Security tools, techniques, and methodologies.
@@ -21,12 +19,10 @@ The publications aim to provide:
 - Offensive and defensive security insights.
 
 ## Publication Identity
-
-**Cyber Phantom**
-
-*Learn | Build | Protect*
-
-*Code | Secure | Defend*
+**— 🦅 Cyber Phantom**
+*🧠 Learn | Build | Protect*
+*💻 Code | Secure | Defend*
+*☢️ Growth | Development | Empowerment*
 
 ---
 
