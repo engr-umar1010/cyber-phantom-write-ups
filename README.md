@@ -3,13 +3,6 @@
 **Cyber Phantom** is a cybersecurity knowledge and research publication focused on practical security concepts, techniques, tools, vulnerabilities, and defensive practices.
 
 This repository serves as a centralized collection of technical write-ups covering different cybersecurity domains.
-
-## Categories
-
-| Category                                                               | Description                                                                                  |
-| ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [Ethical Hacking Fundamentals](Ethical-Hacking-Fundamentals/README.md) | Penetration testing, ethical hacking, vulnerability assessment, and exploitation techniques. |
-
 ## Scope
 The publications aim to provide:
 - Practical cybersecurity knowledge and technical guidance.
@@ -17,7 +10,6 @@ The publications aim to provide:
 - Security tools, techniques, and methodologies.
 - Vulnerability analysis and mitigation strategies.
 - Offensive and defensive security insights.
-
 ## Publication Identity
 **— 🦅 Cyber Phantom**  
 *🧠 Learn | Build | Protect*  
