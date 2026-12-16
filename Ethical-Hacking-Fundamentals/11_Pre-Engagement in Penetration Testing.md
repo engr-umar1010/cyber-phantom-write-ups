@@ -30,7 +30,7 @@ It helps penetration testers:
 ## 2. Main Focus of Pre-Engagement
 
 ### Business Logic and Functionality of the Asset
-The primary focus of Pre-Engagement in this class was understanding the business logic and functionality of the asset.
+The primary focus of Pre-Engagement is understanding the business logic and functionality of the asset.
 
 Before testing an asset, a penetration tester should understand its purpose, intended behaviour, business rules, and operational requirements.
 

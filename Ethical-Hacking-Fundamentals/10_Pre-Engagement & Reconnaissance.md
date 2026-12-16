@@ -206,14 +206,14 @@ Reconnaissance may involve passive and active information gathering, depending o
 ## 5. Difference Between Pre-Engagement and Reconnaissance
 Although both activities help a penetration tester understand the target, their purposes are different.
 
-|Area|Pre-Engagement|Reconnaissance|
-|---|---|---|
-|Main focus|Business logic and functionality|Technical functionality, flaws, architecture, and usage|
-|Perspective|Business and operational|Technical and security|
-|Main question|What does the asset do and why?|How is the asset technically built and operated?|
-|Understanding|Business objectives, workflows, users, and rules|Technologies, infrastructure, services, and architecture|
-|Purpose|Establish engagement requirements and understand the asset|Gather technical intelligence about the target|
-|Main outcome|Defined objectives, scope, authorization, and assessment context|Technical information about the target environment|
+| Area          | Pre-Engagement                                                   | Reconnaissance                                           |
+| ------------- | ---------------------------------------------------------------- | -------------------------------------------------------- |
+| Main focus    | Business logic and functionality                                 | Technical functionality, flaws, architecture, and usage  |
+| Perspective   | Business and operational                                         | Technical and security                                   |
+| Main question | What does the asset do and why?                                  | How is the asset technically built and operated?         |
+| Understanding | Business objectives, workflows, users, and rules                 | Technologies, infrastructure, services, and architecture |
+| Purpose       | Establish engagement requirements and understand the asset       | Gather technical intelligence about the target           |
+| Main outcome  | Defined objectives, scope, authorization, and assessment context | Technical information about the target environment       |
 
 ### Simple Way to Remember
 
