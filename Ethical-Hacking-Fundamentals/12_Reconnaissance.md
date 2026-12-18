@@ -164,13 +164,13 @@ The information collected helps the tester understand the target's technical env
 ---
 ## 8. References
 
-1. PTES – Intelligence Gathering:
+1. PTES – Intelligence Gathering:  
    [http://www.pentest-standard.org/index.php/Intelligence_Gathering](http://www.pentest-standard.org/index.php/Intelligence_Gathering) 
-2. OWASP Web Security Testing Guide:
+2. OWASP Web Security Testing Guide:  
    [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/) 
-3. MITRE ATT&CK – Reconnaissance:
+3. MITRE ATT&CK – Reconnaissance:  
    [https://attack.mitre.org/tactics/TA0043/](https://attack.mitre.org/tactics/TA0043/) 
-4. NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment:
+4. NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment:  
    [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final) 
 
 ---
