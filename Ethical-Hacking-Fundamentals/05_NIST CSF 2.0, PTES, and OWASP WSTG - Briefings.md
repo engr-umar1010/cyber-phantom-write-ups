@@ -170,7 +170,11 @@ These resources serve different purposes and can complement one another.
 5. [OWASP WSTG v4.2 – Web Application Security Testing](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/) 
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+![[01_What Is Cybersecurity and Why It Matters-1797603101160.webp]]<div align="left">
+
+— 🦅 CYBER PHANTOM <br>
+🧠 Learn | Build | Protect <br>
+💻 Code | Secure | Defend <br>
 ☢️ Growth | Development | Empowerment
+
+</div>

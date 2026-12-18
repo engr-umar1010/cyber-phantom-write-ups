@@ -33,9 +33,12 @@ Cybersecurity is not just about preventing hackers from accessing systems. It is
 ## 5. References
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) 
 - [CISA – Secure Our World](https://www.cisa.gov/secure-our-world) 
-
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+![[01_What Is Cybersecurity and Why It Matters-1797603101160.webp]]<div align="left">
+
+— 🦅 CYBER PHANTOM <br>
+🧠 Learn | Build | Protect <br>
+💻 Code | Secure | Defend <br>
 ☢️ Growth | Development | Empowerment
+
+</div>

@@ -106,7 +106,11 @@ All three roles contribute to improving cybersecurity, but their objectives, met
 - [MITRE ATT&CK – Get Started](https://attack.mitre.org/resources/get-started/) 
 - [CISA – Cybersecurity Resources](https://www.cisa.gov/resources-tools) 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+![[01_What Is Cybersecurity and Why It Matters-1797603101160.webp]]<div align="left">
+
+— 🦅 CYBER PHANTOM <br>
+🧠 Learn | Build | Protect <br>
+💻 Code | Secure | Defend <br>
 ☢️ Growth | Development | Empowerment
+
+</div>
