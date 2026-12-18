@@ -111,7 +111,7 @@ It provides a flexible framework for improving cybersecurity risk management, re
 - [NIST CSF 2.0 – Frequently Asked Questions](https://www.nist.gov/cyberframework/faqs) 
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment

@@ -120,11 +120,7 @@ They improve testing coverage, communication, collaboration, risk management, an
 4. [OWASP – Penetration Testing Methodologies](https://wstg.owasp.org/v4.2/3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies/) 
 
 ---
-![[01_What Is Cybersecurity and Why It Matters-1797603101160.webp]]<div align="left">
-
-— 🦅 CYBER PHANTOM <br>
-🧠 Learn | Build | Protect <br>
-💻 Code | Secure | Defend <br>
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment
-
-</div>

@@ -64,11 +64,7 @@ The most important distinction between ethical, black hat, and grey hat hacking 
 - [EC-Council – Certified Ethical Hacker](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) 
 
 ---
-![[01_What Is Cybersecurity and Why It Matters-1797603101160.webp]]<div align="left">
-
-— 🦅 CYBER PHANTOM <br>
-🧠 Learn | Build | Protect <br>
-💻 Code | Secure | Defend <br>
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment
-
-</div>
