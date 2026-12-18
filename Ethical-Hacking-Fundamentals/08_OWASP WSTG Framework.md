@@ -14,6 +14,7 @@ It provides structured testing techniques, procedures, and guidance for identify
 - Improve web application security. 
 - Support professional security assessments and reporting. 
 
+---
 ## 2. Passive Testing and Active Testing
 OWASP WSTG describes two broad approaches to web application testing: Passive Testing and Active Testing.
 
@@ -52,6 +53,7 @@ The tester uses appropriate testing techniques to assess different areas of web 
 
 **Important:** Testing must be conducted on authorized applications and within an agreed scope.
 
+---
 ## 3. Twelve Web Application Security Testing Categories
 In the WSTG v4.2 structure, active testing is divided into 12 main categories.
 
@@ -203,6 +205,7 @@ Focuses on assessing the security of application programming interfaces (APIs).
 |11|Client-Side Testing|Browser-side security|
 |12|API Testing|API security|
 
+---
 ## 5. Practical Example
 Consider a company that hires a penetration tester to assess its web application.
 
@@ -218,6 +221,7 @@ The tester may use OWASP WSTG as a testing guide:
 
 This is an illustrative workflow, not a mandatory fixed sequence.
 
+---
 ## 6. Key Takeaway
 OWASP WSTG is a practical guide for testing the security of web applications and web services.
 
@@ -228,6 +232,7 @@ It helps security professionals assess different areas of application security t
 - Active Testing = Perform security tests to identify weaknesses. 
 - 12 Categories = Different areas of web application security testing in WSTG v4.2. 
 
+---
 ## 7. Version Information
 This note follows **OWASP WSTG v4.2**, which contains the 12 testing categories covered in the course briefing.
 
@@ -235,6 +240,7 @@ OWASP is developing WSTG v5.0. The newer structure reorganizes the testing chapt
 
 When documenting practical work, always identify the WSTG version used so that test references remain clear.
 
+---
 ## 8. Official References
 1. [OWASP Web Security Testing Guide – Official Project](https://owasp.org/www-project-web-security-testing-guide/) 
 2. [OWASP WSTG v4.2 – Web Application Security Testing](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/) 
@@ -242,7 +248,7 @@ When documenting practical work, always identify the WSTG version used so that t
 4. [OWASP WSTG – Official GitHub Repository](https://github.com/OWASP/wstg) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals 
-**Topic:** OWASP Web Security Testing Guide (WSTG) 
-**Reference Version:** 4.2
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

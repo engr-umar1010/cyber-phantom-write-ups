@@ -78,7 +78,6 @@ Its functionality may include:
 Understanding these features helps the tester identify the application's important components and interactions.
 
 ---
-
 ## 3. Important Activities During Pre-Engagement
 Pre-Engagement involves more than understanding business logic and functionality. It also establishes the formal requirements of a penetration testing engagement.
 
@@ -149,7 +148,6 @@ The organization and testing team should establish:
 - Final report delivery requirements. 
 
 ---
-
 ## 4. Reconnaissance
 
 ### What Is Reconnaissance?
@@ -201,7 +199,6 @@ Reconnaissance may involve passive and active information gathering, depending o
 **Important:** Identifying a potential weakness during reconnaissance does not automatically mean that the weakness has been validated. Validation generally requires further assessment.
 
 ---
-
 ## 5. Difference Between Pre-Engagement and Reconnaissance
 Although both activities help a penetration tester understand the target, their purposes are different.
 
@@ -223,7 +220,6 @@ Understand the business purpose and functionality of the asset.
 Understand the technical structure and behaviour of the asset.
 
 ---
-
 ## 6. Practical Example: Understanding an E-commerce Application
 Consider an organization that wants a penetration test of its e-commerce website.
 ### Stage 1: Pre-Engagement
@@ -264,7 +260,6 @@ Reconnaissance provides technical information about the target environment.
 Together, they help prepare for subsequent penetration testing activities.
 
 ---
-
 ## 7. Importance of Pre-Engagement in Penetration Testing
 Pre-Engagement is important because it establishes the foundation of a penetration testing engagement.
 
@@ -283,7 +278,6 @@ Its benefits include:
 Without proper Pre-Engagement, a penetration tester may misunderstand the target, test unauthorized assets, disrupt business operations, or conduct an assessment that does not meet the organization's requirements.
 
 ---
-
 ## 8. Important Considerations
 - Understand the asset before conducting technical testing. 
 - Business functionality and technical functionality are related but different concepts. 
@@ -296,7 +290,6 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 - A suspected weakness is not necessarily a confirmed vulnerability. 
 
 ---
-
 ## 9. Key Takeaways
 - Pre-Engagement is an important initial phase of a penetration testing engagement. 
 - The main focus of Pre-Engagement is understanding the business logic & functionality of the asset. 
@@ -309,31 +302,17 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 - Both contribute to effective and properly authorized penetration testing. 
 
 ---
-
 ## 10. References and Further Reading
-1. **Penetration Testing Execution Standard (PTES) – Pre-engagement Interactions** 
- [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement) 
-2. **NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment** 
- [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final) 
-3. **OWASP Web Security Testing Guide (WSTG)** 
- [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/) 
-4. **OWASP Web Security Testing Guide – Information Gathering** 
- [https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/) 
+1. **Penetration Testing Execution Standard (PTES) – Pre-engagement Interactions**
+   [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement) 
+2. **NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment**
+   [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final) 
+3. **OWASP Web Security Testing Guide (WSTG)**
+   [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/) 
+4. **OWASP Web Security Testing Guide – Information Gathering**
+   [https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/) 
 
 ---
-
-## Note Information
-- **Topic:** Pre-Engagement and Reconnaissance 
-- **Course:** MasaudSec Academy – Ethical Hacking Fundamentals 
-- **Class:** 04 
-- **Primary Focus:** Pre-Engagement 
-- **Secondary Topic:** Reconnaissance 
-- **Category:** Offensive Security / Penetration Testing 
-- **Note Type:** Theoretical Reference Note 
-- **Publication Status:** Personal learning documentation – not a public write-up 
-
----
-
 — 🦅 CYBER PHANTOM 
 🧠 Learn | Build | Protect 
 💻 Code | Secure | Defend 

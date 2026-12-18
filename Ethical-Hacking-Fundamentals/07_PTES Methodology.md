@@ -8,6 +8,8 @@ It is a structured standard developed by information security practitioners to p
 PTES defines seven main phases, covering the process from initial client discussions and engagement planning to technical testing and final reporting.
 
 Its purpose is to help penetration testers conduct security assessments in a systematic, organized, and professional manner.
+
+---
 ## 2. Seven Phases of PTES
 PTES consists of the following seven phases:
 1. Pre-Engagement Interactions 
@@ -17,6 +19,7 @@ PTES consists of the following seven phases:
 5. Exploitation 
 6. Post Exploitation 
 7. Reporting 
+
 ### 2.1 Pre-Engagement Interactions
 This phase involves discussions and planning between the penetration testing team and the client before testing begins.
 
@@ -29,6 +32,7 @@ This phase involves discussions and planning between the penetration testing tea
 - Agree on timelines and testing limitations. 
 
 **Purpose:** Establish clear expectations, boundaries, and authorization before conducting penetration testing.
+
 ### 2.2 Intelligence Gathering
 This phase involves collecting information about the target organization, systems, networks, and applications.
 
@@ -41,6 +45,7 @@ This phase involves collecting information about the target organization, system
 - Discover potential entry points. 
 
 **Purpose:** Understand the target environment and collect information that may help identify potential attack surfaces.
+
 ### 2.3 Threat Modeling
 This phase involves analyzing the target environment to identify important assets, potential threats, and possible attack scenarios.
 
@@ -52,6 +57,7 @@ This phase involves analyzing the target environment to identify important asset
 - Prioritize areas that require security testing. 
 
 **Purpose:** Understand what needs protection, what could be targeted, and how potential attacks might affect the organization.
+
 ### 2.4 Vulnerability Analysis
 This phase focuses on identifying and analyzing potential security weaknesses in the target environment.
 
@@ -64,6 +70,7 @@ This phase focuses on identifying and analyzing potential security weaknesses in
 - Prioritize findings based on risk. 
 
 **Purpose:** Discover and assess security weaknesses that may be exploited by attackers.
+
 ### 2.5 Exploitation
 This phase involves attempting to exploit identified vulnerabilities to determine whether they can be used to compromise the target environment.
 
@@ -75,6 +82,7 @@ This phase involves attempting to exploit identified vulnerabilities to determin
 - Avoid unnecessary disruption to systems. 
 
 **Purpose:** Demonstrate the real-world security impact of identified vulnerabilities through authorized testing.
+
 ### 2.6 Post Exploitation
 This phase focuses on assessing the impact of a successful exploitation within the authorized testing scope.
 
@@ -87,6 +95,7 @@ This phase focuses on assessing the impact of a successful exploitation within t
 - Collect relevant evidence. 
 
 **Purpose:** Understand how far an attacker could potentially go after successfully exploiting a vulnerability.
+
 ### 2.7 Reporting
 This is the final phase of the penetration testing engagement.
 
@@ -128,6 +137,8 @@ It involves documenting the testing activities, findings, evidence, risks, and r
 |Exploitation|Validating vulnerabilities through controlled exploitation|
 |Post Exploitation|Assessing the impact of successful exploitation|
 |Reporting|Documenting findings and remediation recommendations|
+
+---
 ## 4. Practical Example
 Consider a company that hires a penetration testing team to assess its web application.
 The team may follow PTES as follows:
@@ -138,18 +149,23 @@ The team may follow PTES as follows:
 5. **Exploitation:** Safely validate confirmed vulnerabilities within the agreed scope. 
 6. **Post Exploitation:** Assess the potential impact of successful exploitation. 
 7. **Reporting:** Prepare a report containing findings, evidence, severity, and remediation guidance. 
+
+---
 ## 5. Key Takeaway
 PTES provides a structured approach to conducting penetration testing engagements, from initial client discussions to final reporting.
 
 Its seven phases help penetration testers plan their work, gather intelligence, identify vulnerabilities, validate security weaknesses, assess impact, and communicate findings professionally.
 
 **Remember:** Proper authorization, defined scope, and agreed rules of engagement must guide every phase of a penetration testing engagement.
+
+---
 ## 6. Official References
 - [PTES – Penetration Testing Execution Standard](http://www.pentest-standard.org/index.php/Main_Page) 
 - [PTES – Technical Guidelines](http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines) 
 - [NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment](https://csrc.nist.gov/pubs/sp/800/115/final) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals 
-**Topic:** Penetration Testing Execution Standard (PTES)
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

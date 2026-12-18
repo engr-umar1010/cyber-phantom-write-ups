@@ -17,6 +17,7 @@ Cybersecurity methodologies help organizations and security professionals to:
 6. **Improve Collaboration:** Help different organizations understand, compare, and work with each other's security assessment results. 
 7. **Manage Security Risks:** Identify, assess, prioritize, and address security risks. 
 
+---
 ## 3. Three Important Cybersecurity Frameworks and Guides
 
 ### 3.1 NIST Cybersecurity Framework (CSF) 2.0
@@ -83,6 +84,7 @@ It helps security professionals systematically evaluate different areas of web a
 **Official Resource:** 
 [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
 
+---
 ## 4. Key Differences
 
 |Framework / Guide|Primary Purpose|Main Focus|
@@ -91,6 +93,7 @@ It helps security professionals systematically evaluate different areas of web a
 |PTES|Structure penetration testing engagements|Penetration testing lifecycle|
 |OWASP WSTG|Guide web application security testing|Web application and web service security|
 
+---
 ## 5. How These Resources Work Together
 Organizations can use different frameworks and guides together because they address different security needs.
 
@@ -101,6 +104,7 @@ For example:
 
 Using these resources together can improve the structure, coverage, and quality of security assessments.
 
+---
 ## 6. Key Takeaway
 Cybersecurity frameworks, standards, and testing guides help organizations perform security activities in a structured, consistent, and professional manner.
 
@@ -108,6 +112,7 @@ They improve testing coverage, communication, collaboration, risk management, an
 
 **Remember:** These resources serve different purposes. Select them according to the organization's objectives, testing scope, and security requirements.
 
+---
 ## 7. References
 1. [NIST – Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) 
 2. [PTES – Penetration Testing Execution Standard](https://www.pentest-standard.org/) 
@@ -115,6 +120,7 @@ They improve testing coverage, communication, collaboration, risk management, an
 4. [OWASP – Penetration Testing Methodologies](https://wstg.owasp.org/v4.2/3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies/) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals 
-**Topic:** Methodologies of Engagement
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

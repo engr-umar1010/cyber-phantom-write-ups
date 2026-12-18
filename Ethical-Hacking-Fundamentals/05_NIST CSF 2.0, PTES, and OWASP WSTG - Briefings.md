@@ -1,6 +1,6 @@
 # Cybersecurity Testing Methodologies – Briefing & Overview
 
-## 1. Introduction: Methodologies of Engagement
+## Introduction: Methodologies of Engagement
 When organizations hire cybersecurity companies or security professionals to conduct security testing engagements, they use established frameworks, standards, and testing guides to perform the work in a structured and professional manner.
 
 These resources provide guidance for planning, conducting, assessing, and reporting cybersecurity activities.
@@ -22,8 +22,7 @@ They help organizations and security professionals to:
 - Make security assessment results easier to understand and compare. 
 
 ---
-
-## 2. NIST Cybersecurity Framework (CSF) 2.0
+## 1. NIST Cybersecurity Framework (CSF) 2.0
 
 ### What Is NIST CSF 2.0?
 **NIST CSF 2.0** is a cybersecurity risk management framework developed by the National Institute of Standards and Technology (NIST).
@@ -51,8 +50,7 @@ NIST CSF 2.0 focuses on managing cybersecurity risks across an entire organizati
 [https://www.nist.gov/cyberframework](https://www.nist.gov/cyberframework)
 
 ---
-
-## 3. Penetration Testing Execution Standard (PTES)
+## 2. Penetration Testing Execution Standard (PTES)
 
 ### What Is PTES?
 **PTES** stands for Penetration Testing Execution Standard.
@@ -82,8 +80,7 @@ It provides a common approach to testing and reporting, making the results easie
 [https://www.pentest-standard.org/](https://www.pentest-standard.org/)
 
 ---
-
-## 4. OWASP Web Security Testing Guide (WSTG)
+## 3. OWASP Web Security Testing Guide (WSTG)
 
 ### What Is OWASP WSTG?
 **OWASP WSTG** stands for Open Worldwide Application Security Project Web Security Testing Guide.
@@ -164,6 +161,7 @@ These resources serve different purposes and can complement one another.
 4. Authorization and an agreed testing scope are essential before conducting security tests. 
 5. These resources are guides and frameworks, not guarantees that every vulnerability will be discovered. 
 
+---
 ## 7. References
 1. [NIST – Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) 
 2. [NIST – CSF 2.0 Frequently Asked Questions](https://www.nist.gov/cyberframework/faqs) 
@@ -172,7 +170,7 @@ These resources serve different purposes and can complement one another.
 5. [OWASP WSTG v4.2 – Web Application Security Testing](https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals 
-**Topic:** Methodologies of Engagement 
-**Subject:** NIST CSF 2.0, PTES, and OWASP WSTG
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

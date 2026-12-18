@@ -36,6 +36,7 @@ They might disclose vulnerabilities to the affected organization or publicly rep
 - Intentions may not be malicious. 
 - Can still violate laws, policies, and privacy rights. 
 
+---
 ## 4. Key Differences
 
 |Factor|Ethical Hacker|Black Hat Hacker|Grey Hat Hacker|
@@ -46,6 +47,7 @@ They might disclose vulnerabilities to the affected organization or publicly rep
 |Vulnerability Reporting|Responsible reporting|Usually not responsible|May disclose findings|
 |Legal/Ethical Status|Authorized and lawful when properly conducted|Generally illegal|May be unlawful despite good intentions|
 
+---
 ## 5. Key Takeaway
 The most important distinction between ethical, black hat, and grey hat hacking is **authorization, intent, and conduct**.
 
@@ -55,12 +57,14 @@ The most important distinction between ethical, black hat, and grey hat hacking 
 
 **Remember:** Good intentions do not replace authorization. Always obtain permission before testing or accessing systems.
 
+---
 ## 6. References
 - [NIST Computer Security Resource Center – Glossary](https://csrc.nist.gov/glossary) 
 - [CISA – Cybersecurity Resources](https://www.cisa.gov/resources-tools) 
 - [EC-Council – Certified Ethical Hacker](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals, Class 01 
-**Topic:** Ethical Hacking vs Black Hat/Grey Hat Hacking
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

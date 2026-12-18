@@ -29,11 +29,13 @@ The CIA Triad represents three fundamental principles of information security.
 ## 4. Key Takeaway
 Cybersecurity is not just about preventing hackers from accessing systems. It is about protecting digital assets, maintaining privacy, ensuring reliable operations, and managing cyber risks.
 
+---
 ## 5. References
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) 
 - [CISA – Secure Our World](https://www.cisa.gov/secure-our-world) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals, Class 01 
-**Topic:** What Is Cybersecurity and Why It Matters?
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

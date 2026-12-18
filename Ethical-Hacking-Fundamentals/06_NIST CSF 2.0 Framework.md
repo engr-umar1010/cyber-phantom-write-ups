@@ -11,6 +11,7 @@ NIST CSF 2.0 provides a structured approach to managing cybersecurity risks acro
 
 **Important:** NIST CSF 2.0 is a cybersecurity risk management framework. It is not specifically a penetration testing methodology or a complete GRC framework. It can support an organization's broader Governance, Risk, and Compliance (GRC) activities.
 
+---
 ## 2. Six Core Functions of NIST CSF 2.0
 NIST CSF 2.0 consists of six core functions:
 
@@ -84,6 +85,7 @@ The six functions provide a comprehensive approach to organizational cybersecuri
 
 **Important:** These functions are not six sequential steps. They work together continuously as part of an organization's cybersecurity risk management activities.
 
+---
 ## 4. Practical Example
 Consider a company that operates an online business and stores customer information.
 
@@ -96,17 +98,20 @@ Consider a company that operates an online business and stores customer informat
 |Respond|Investigate and contain a detected security incident.|
 |Recover|Restore affected services and data from secure backups.|
 
+---
 ## 5. Key Takeaway
 NIST CSF 2.0 helps organizations manage cybersecurity risks through six core functions: Govern, Identify, Protect, Detect, Respond, and Recover.
 
 It provides a flexible framework for improving cybersecurity risk management, regardless of an organization's size or industry.
 
+---
 ## 6. Official References
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) 
 - [NIST CSF 2.0 – Framework Document](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) 
 - [NIST CSF 2.0 – Frequently Asked Questions](https://www.nist.gov/cyberframework/faqs) 
 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals 
-**Topic:** NIST Cybersecurity Framework (CSF) 2.0
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

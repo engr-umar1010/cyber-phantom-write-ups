@@ -66,6 +66,7 @@ Security research can involve offensive security, defensive security, vulnerabil
 - Cryptography Research 
 - Threat Research 
 
+---
 ## 4. Key Differences
 
 |Factor|Penetration Tester|Red Teamer|Security Researcher|
@@ -76,6 +77,7 @@ Security research can involve offensive security, defensive security, vulnerabil
 |Methodology|Structured penetration testing|Threat-informed adversary emulation|Research, experimentation, and analysis|
 |Main Output|Penetration testing report|Red team assessment report|Research findings, technical papers, or vulnerability reports|
 
+---
 ## 5. Important Concepts
 
 ### Penetration Testing vs Red Teaming
@@ -91,6 +93,7 @@ Seniority depends on individual experience, technical expertise, responsibilitie
 
 These roles represent different professional specializations rather than fixed career ranks.
 
+---
 ## 6. Key Takeaway
 - **Penetration Tester:** Finds and validates security weaknesses. 
 - **Red Teamer:** Simulates adversary activity to evaluate organizational security capabilities. 
@@ -103,6 +106,7 @@ All three roles contribute to improving cybersecurity, but their objectives, met
 - [MITRE ATT&CK – Get Started](https://attack.mitre.org/resources/get-started/) 
 - [CISA – Cybersecurity Resources](https://www.cisa.gov/resources-tools) 
 ---
-
-**Source:** MasaudSec Academy – Ethical Hacking Fundamentals, Class 01 
-**Topic:** Roles – Penetration Tester, Red Teamer, and Security Researcher
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
+☢️ Growth | Development | Empowerment

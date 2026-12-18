@@ -26,7 +26,6 @@ It helps penetration testers:
 - Maintain clear communication with the organization. 
 
 ---
-
 ## 2. Main Focus of Pre-Engagement
 
 ### Business Logic and Functionality of the Asset
@@ -92,7 +91,6 @@ Business logic and functionality are closely related, but they are not the same.
 Understanding both helps identify possible business logic and access-control weaknesses.
 
 ---
-
 ## 3. Understanding the Asset During Pre-Engagement
 An asset is a system, application, network, device, service, or other resource that has value to an organization.
 
@@ -163,7 +161,6 @@ Examples:
 These areas help the tester understand which functions may have a greater business impact if compromised.
 
 ---
-
 ## 4. Important Activities During Pre-Engagement
 Pre-Engagement involves more than understanding business logic and functionality. It also establishes the formal requirements and boundaries of a penetration testing engagement.
 
@@ -286,7 +283,6 @@ It may include:
 - Reporting requirements. 
 
 ---
-
 ## 5. Important Documents in Pre-Engagement
 Several documents may be prepared or agreed upon before a penetration testing engagement.
 
@@ -342,7 +338,6 @@ It may cover:
 **Note:** These documents serve different purposes. Their exact names, formats, and legal requirements depend on the engagement and applicable agreements.
 
 ---
-
 ## 6. Practical Example: Pre-Engagement for an E-commerce Application
 
 Consider an organization that wants a penetration test of its e-commerce website.
@@ -419,7 +414,6 @@ The penetration tester has a clear understanding of the asset's business purpose
 This provides a proper foundation for subsequent testing activities.
 
 ---
-
 ## 7. Difference Between Pre-Engagement and Reconnaissance
 Pre-Engagement and Reconnaissance are related but serve different purposes.
 
@@ -431,7 +425,6 @@ Pre-Engagement and Reconnaissance are related but serve different purposes.
 |Understanding|Business objectives, workflows, users, and rules|Technologies, infrastructure, services, and architecture|
 |Purpose|Establish engagement requirements and assessment boundaries|Gather technical intelligence about the target|
 |Main outcome|Defined objectives, scope, authorization, and assessment context|Technical information about the target environment|
-
 ### Simple Way to Remember
 
 **Pre-Engagement:**
@@ -443,7 +436,6 @@ Understand the technical structure, technologies, architecture, and behavior of 
 **Important distinction:** Pre-Engagement establishes the conditions under which testing may occur. Reconnaissance gathers information about the authorized target. Reconnaissance is not permission to test or exploit an asset.
 
 ---
-
 ## 8. Importance of Pre-Engagement in Penetration Testing
 Pre-Engagement is essential because it establishes the foundation of a professional penetration testing engagement.
 
@@ -464,7 +456,6 @@ Its benefits include:
 Without proper Pre-Engagement, a penetration tester may misunderstand the target, test unauthorized assets, disrupt business operations, or deliver an assessment that does not meet the organization's requirements.
 
 ---
-
 ## 9. Common Mistakes to Avoid
 - Starting technical testing without written authorization. 
 - Assuming that permission to test one asset includes related third-party systems. 
@@ -480,7 +471,6 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 - Treating a suspected weakness as a confirmed vulnerability without validation. 
 
 ---
-
 ## 10. Key Takeaways
 - Pre-Engagement is an important initial phase of a penetration testing engagement. 
 - Its primary focus is understanding the business logic and functionality of the asset. 
@@ -496,7 +486,6 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 - Proper Pre-Engagement helps ensure that penetration testing is authorized, controlled, and aligned with business objectives. 
 
 ---
-
 ## 11. References and Further Reading
 
 ### 1. Penetration Testing Execution Standard (PTES)
@@ -519,18 +508,6 @@ Provides guidance for assessing web application and web service security.
 [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
-
-## Note Information
-- **Topic:** Pre-Engagement 
-- **Course:** MasaudSec Academy – Ethical Hacking Fundamentals 
-- **Class:** 05 
-- **Primary Focus:** Business Logic and Functionality of the Asset 
-- **Category:** Offensive Security / Penetration Testing 
-- **Note Type:** Theoretical Reference Note 
-- **Publication Status:** Personal Learning Documentation – Not a Public Write-up 
-
----
-
 — 🦅 CYBER PHANTOM 
 🧠 Learn | Build | Protect 
 💻 Code | Secure | Defend 
