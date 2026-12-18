@@ -174,7 +174,7 @@ The information collected helps the tester understand the target's technical env
    [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final) 
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment

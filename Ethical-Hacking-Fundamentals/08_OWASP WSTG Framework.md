@@ -248,7 +248,7 @@ When documenting practical work, always identify the WSTG version used so that t
 4. [OWASP WSTG – Official GitHub Repository](https://github.com/OWASP/wstg) 
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment

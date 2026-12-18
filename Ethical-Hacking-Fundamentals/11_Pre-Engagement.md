@@ -508,7 +508,7 @@ Provides guidance for assessing web application and web service security.
 [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment

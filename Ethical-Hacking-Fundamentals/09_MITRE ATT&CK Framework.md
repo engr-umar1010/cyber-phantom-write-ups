@@ -551,7 +551,7 @@ These resources serve different purposes and can complement one another.
    [https://attack.mitre.org/resources/versions/](https://attack.mitre.org/resources/versions/) 
 
 ---
-— 🦅 CYBER PHANTOM 
-🧠 Learn | Build | Protect 
-💻 Code | Secure | Defend 
+— 🦅 CYBER PHANTOM  
+🧠 Learn | Build | Protect  
+💻 Code | Secure | Defend  
 ☢️ Growth | Development | Empowerment
