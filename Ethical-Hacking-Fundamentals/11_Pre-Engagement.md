@@ -489,7 +489,7 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 ## 11. References and Further Reading
 
 ### 1. Penetration Testing Execution Standard (PTES)
-Official PTES website:
+Official PTES website:  
 [http://www.pentest-standard.org/](http://www.pentest-standard.org/)  
 Pre-Engagement Interactions:  
 [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement)
