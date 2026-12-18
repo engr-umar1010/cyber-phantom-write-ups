@@ -21,6 +21,7 @@ Reconnaissance is an important part of penetration testing because it helps test
 There are two major types of reconnaissance:
 1. Passive Reconnaissance 
 2. Active Reconnaissance 
+---
 ### 2.1 Passive Reconnaissance
 Passive Reconnaissance is an information-gathering approach in which a penetration tester collects information about a target through third-party sources without directly interacting with the target's infrastructure.
 
@@ -163,7 +164,6 @@ The information collected helps the tester understand the target's technical env
 
 ---
 ## 8. References
-
 1. PTES – Intelligence Gathering:  
    [http://www.pentest-standard.org/index.php/Intelligence_Gathering](http://www.pentest-standard.org/index.php/Intelligence_Gathering) 
 2. OWASP Web Security Testing Guide:  
