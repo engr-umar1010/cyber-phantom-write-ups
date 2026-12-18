@@ -490,21 +490,21 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 
 ### 1. Penetration Testing Execution Standard (PTES)
 Official PTES website:
-[http://www.pentest-standard.org/](http://www.pentest-standard.org/)
-Pre-Engagement Interactions:
+[http://www.pentest-standard.org/](http://www.pentest-standard.org/)  
+Pre-Engagement Interactions:  
 [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement)
 
 ### 2. NIST SP 800-115
 **Technical Guide to Information Security Testing and Assessment**
-Provides guidance on planning and conducting technical security assessments, developing assessment plans, defining testing boundaries, and establishing Rules of Engagement.
+Provides guidance on planning and conducting technical security assessments, developing assessment plans, defining testing boundaries, and establishing Rules of Engagement.  
 [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
 
 ### 3. NIST SP 800-115 – Assessment Plan Development
-Provides guidance on documenting assessment activities, scope, authorized systems, permitted testing, logistics, data handling, and incident procedures.
+Provides guidance on documenting assessment activities, scope, authorized systems, permitted testing, logistics, data handling, and incident procedures.  
 [https://nvlpubs.nist.gov/nistpubs/Legacy/SP/NISTspecialpublication800-115.pdf](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/NISTspecialpublication800-115.pdf)
 
 ### 4. OWASP Web Security Testing Guide (WSTG)
-Provides guidance for assessing web application and web service security.
+Provides guidance for assessing web application and web service security.  
 [https://owasp.org/www-project-web-security-testing-guide/](https://owasp.org/www-project-web-security-testing-guide/)
 
 ---
