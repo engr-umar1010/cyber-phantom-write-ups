@@ -303,7 +303,8 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 
 ---
 ## 10. References and Further Reading
-1. **Penetration Testing Execution Standard (PTES) – Pre-engagement Interactions**  [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement) 
+1. **Penetration Testing Execution Standard (PTES) – Pre-engagement Interactions**  
+   [http://www.pentest-standard.org/index.php/Pre-engagement](http://www.pentest-standard.org/index.php/Pre-engagement) 
 2. **NIST SP 800-115 – Technical Guide to Information Security Testing and Assessment**  
    [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final) 
 3. **OWASP Web Security Testing Guide (WSTG)**  
