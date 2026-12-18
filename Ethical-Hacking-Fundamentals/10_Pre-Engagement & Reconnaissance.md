@@ -12,7 +12,6 @@ Two important activities in this process are:
 Both activities help penetration testers understand the target environment and prepare for an effective security assessment.
 
 ---
-
 ## 2. Pre-Engagement
 
 ### What Is Pre-Engagement?
@@ -206,14 +205,14 @@ Reconnaissance may involve passive and active information gathering, depending o
 ## 5. Difference Between Pre-Engagement and Reconnaissance
 Although both activities help a penetration tester understand the target, their purposes are different.
 
-| Area          | Pre-Engagement                                                   | Reconnaissance                                           |
+| Area | Pre-Engagement | Reconnaissance |
 | ------------- | ---------------------------------------------------------------- | -------------------------------------------------------- |
-| Main focus    | Business logic and functionality                                 | Technical functionality, flaws, architecture, and usage  |
-| Perspective   | Business and operational                                         | Technical and security                                   |
-| Main question | What does the asset do and why?                                  | How is the asset technically built and operated?         |
-| Understanding | Business objectives, workflows, users, and rules                 | Technologies, infrastructure, services, and architecture |
-| Purpose       | Establish engagement requirements and understand the asset       | Gather technical intelligence about the target           |
-| Main outcome  | Defined objectives, scope, authorization, and assessment context | Technical information about the target environment       |
+| Main focus | Business logic and functionality | Technical functionality, flaws, architecture, and usage |
+| Perspective | Business and operational | Technical and security |
+| Main question | What does the asset do and why? | How is the asset technically built and operated? |
+| Understanding | Business objectives, workflows, users, and rules | Technologies, infrastructure, services, and architecture |
+| Purpose | Establish engagement requirements and understand the asset | Gather technical intelligence about the target |
+| Main outcome | Defined objectives, scope, authorization, and assessment context | Technical information about the target environment |
 
 ### Simple Way to Remember
 
@@ -300,7 +299,7 @@ Without proper Pre-Engagement, a penetration tester may misunderstand the target
 
 ## 9. Key Takeaways
 - Pre-Engagement is an important initial phase of a penetration testing engagement. 
-- Its main focus in this class was understanding the business logic and functionality of the asset. 
+- The main focus of Pre-Engagement is understanding the business logic & functionality of the asset. 
 - Business logic defines the rules and processes that control how an application operates. 
 - Asset functionality describes the features and operations provided by the asset. 
 - Pre-Engagement also establishes objectives, scope, authorization, Rules of Engagement, constraints, and communication procedures. 

@@ -14,16 +14,16 @@ Pre-Engagement is about understanding the business purpose and functionality of 
 Pre-Engagement provides a clear foundation for a penetration testing engagement.
 
 It helps penetration testers:
-- Understand the asset's business purpose.    
-- Understand its functionality and workflows.    
-- Identify critical business operations.    
-- Understand the organization's security objectives.    
-- Define assessment scope and boundaries.    
-- Obtain proper authorization.    
-- Establish testing rules and restrictions.    
-- Identify operational risks.    
-- Plan testing activities.    
-- Maintain clear communication with the organization.    
+- Understand the asset's business purpose. 
+- Understand its functionality and workflows. 
+- Identify critical business operations. 
+- Understand the organization's security objectives. 
+- Define assessment scope and boundaries. 
+- Obtain proper authorization. 
+- Establish testing rules and restrictions. 
+- Identify operational risks. 
+- Plan testing activities. 
+- Maintain clear communication with the organization. 
 
 ---
 
@@ -45,13 +45,13 @@ Business logic determines what users can do, what conditions must be satisfied, 
 
 **Example: E-commerce Application**
 An e-commerce application may have the following business rules:
-- Customers must register or log in to access certain features.    
-- Customers can add products to their shopping carts.    
-- Orders must follow a defined checkout process.    
-- Payments must be validated before orders are confirmed.    
-- Customers should only access their own order information.    
-- Refund requests must follow the organization's refund policy.    
-- Administrators have additional permissions to manage products and orders.    
+- Customers must register or log in to access certain features. 
+- Customers can add products to their shopping carts. 
+- Orders must follow a defined checkout process. 
+- Payments must be validated before orders are confirmed. 
+- Customers should only access their own order information. 
+- Refund requests must follow the organization's refund policy. 
+- Administrators have additional permissions to manage products and orders. 
 
 Understanding these rules helps a penetration tester identify security requirements and areas where incorrect implementation could introduce vulnerabilities.
 
@@ -62,16 +62,16 @@ A penetration tester should understand how the asset operates under normal condi
 
 **Example: E-commerce Application**
 Its functionality may include:
-- User registration.    
-- Authentication and login.    
-- Password recovery.    
-- Product browsing.    
-- Product searching.    
-- Shopping cart management.    
-- Checkout and payment processing.    
-- Order tracking.    
-- Refund requests.    
-- Administrator dashboard.    
+- User registration. 
+- Authentication and login. 
+- Password recovery. 
+- Product browsing. 
+- Product searching. 
+- Shopping cart management. 
+- Checkout and payment processing. 
+- Order tracking. 
+- Refund requests. 
+- Administrator dashboard. 
 
 Understanding these functions helps the tester identify important application components, user interactions, and business workflows.
 
@@ -86,8 +86,8 @@ Business logic and functionality are closely related, but they are not the same.
 |Example: Only authorized customers can access their own orders.|Example: Customers can view their order history.|
 
 **Simple example:**
-- Functionality: A customer can request a refund.    
-- Business logic: A refund is permitted only when the order meets the organization's refund conditions.    
+- Functionality: A customer can request a refund. 
+- Business logic: A refund is permitted only when the order meets the organization's refund conditions. 
 
 Understanding both helps identify possible business logic and access-control weaknesses.
 
@@ -103,62 +103,62 @@ Important areas include:
 Understand why the asset exists and what business problem it solves.
 
 Questions:
-- What is the asset?    
-- Why does the organization use it?    
-- What business objectives does it support?    
-- What services does it provide?    
+- What is the asset? 
+- Why does the organization use it? 
+- What business objectives does it support? 
+- What services does it provide? 
 
 ### 3.2 Intended Users
 Identify the individuals or groups who interact with the asset.
 
 Examples:
-- Customers.    
-- Employees.    
-- Administrators.    
-- Managers.    
-- External service providers.    
+- Customers. 
+- Employees. 
+- Administrators. 
+- Managers. 
+- External service providers. 
 
 ### 3.3 User Roles and Permissions
 Understand the different roles and their expected access levels.
 
 Examples:
-- Guest user.    
-- Registered customer.    
-- Employee.    
-- Administrator.    
-- Super administrator.    
+- Guest user. 
+- Registered customer. 
+- Employee. 
+- Administrator. 
+- Super administrator. 
 
 ### 3.4 Business Workflows
 Understand the processes through which users perform different operations.
 
 Examples:
-- Registration and account creation.    
-- Login and authentication.    
-- Product purchasing.    
-- Payment processing.    
-- Order management.    
-- Refund processing.    
+- Registration and account creation. 
+- Login and authentication. 
+- Product purchasing. 
+- Payment processing. 
+- Order management. 
+- Refund processing. 
 
 ### 3.5 Data and Information
 Understand the types of information processed, stored, or transmitted by the asset.
 
 Examples:
-- Personal information.    
-- Customer records.    
-- Payment-related information.    
-- Business documents.    
-- Account credentials.    
-- Transaction records.    
+- Personal information. 
+- Customer records. 
+- Payment-related information. 
+- Business documents. 
+- Account credentials. 
+- Transaction records. 
 
 ### 3.6 Critical Business Operations
 Identify the functions that are important to the organization's operations.
 
 Examples:
-- Payment processing.    
-- Customer account management.    
-- Financial transactions.    
-- Order processing.    
-- Business data management.    
+- Payment processing. 
+- Customer account management. 
+- Financial transactions. 
+- Order processing. 
+- Business data management. 
 
 These areas help the tester understand which functions may have a greater business impact if compromised.
 
@@ -171,22 +171,22 @@ Pre-Engagement involves more than understanding business logic and functionality
 The tester should understand what the organization expects from the security assessment.
 
 Questions:
-- Why does the organization require a penetration test?    
-- What security concerns does it have?    
-- Which assets need assessment?    
-- What are the expected outcomes?    
-- Are there specific compliance or security requirements?    
+- Why does the organization require a penetration test? 
+- What security concerns does it have? 
+- Which assets need assessment? 
+- What are the expected outcomes? 
+- Are there specific compliance or security requirements? 
 
 ### 4.2 Defining Assessment Objectives
 Assessment objectives describe what the penetration test is intended to achieve.
 
 Examples:
-- Identify security vulnerabilities.    
-- Assess web application security.    
-- Evaluate network security.    
-- Assess authentication and authorization mechanisms.    
-- Identify weaknesses in business logic.    
-- Evaluate the effectiveness of selected security controls.    
+- Identify security vulnerabilities. 
+- Assess web application security. 
+- Evaluate network security. 
+- Assess authentication and authorization mechanisms. 
+- Identify weaknesses in business logic. 
+- Evaluate the effectiveness of selected security controls. 
 
 Objectives should be clear and aligned with the organization's security requirements.
 
@@ -194,23 +194,23 @@ Objectives should be clear and aligned with the organization's security requirem
 **Scope** defines the assets, systems, activities, and boundaries included in the penetration testing engagement.
 
 Examples of in-scope assets:
-- Websites.    
-- Web applications.    
-- APIs.    
-- Servers.    
-- Network devices.    
-- Cloud infrastructure.    
-- Specific IP addresses and domains.    
+- Websites. 
+- Web applications. 
+- APIs. 
+- Servers. 
+- Network devices. 
+- Cloud infrastructure. 
+- Specific IP addresses and domains. 
 
 It is equally important to identify out-of-scope assets that must not be tested.
 
 Scope should clearly define:
-- Authorized target assets.    
-- In-scope domains and IP addresses.    
-- Included applications and services.    
-- Excluded systems.    
-- Permitted testing activities.    
-- Testing limitations.    
+- Authorized target assets. 
+- In-scope domains and IP addresses. 
+- Included applications and services. 
+- Excluded systems. 
+- Permitted testing activities. 
+- Testing limitations. 
 
 ### 4.4 Obtaining Authorization
 Written authorization must be obtained before conducting security testing.
@@ -218,12 +218,12 @@ Written authorization must be obtained before conducting security testing.
 Authorization establishes that the tester has permission to assess the specified assets and perform the agreed testing activities.
 
 Important considerations:
-- Identify the authorized organization or asset owner.    
-- Obtain written permission.    
-- Clearly document authorized assets.    
-- Define permitted testing activities.    
-- Obtain required third-party permissions when applicable.    
-- Retain evidence of authorization.    
+- Identify the authorized organization or asset owner. 
+- Obtain written permission. 
+- Clearly document authorized assets. 
+- Define permitted testing activities. 
+- Obtain required third-party permissions when applicable. 
+- Retain evidence of authorization. 
 
 **Important:** Permission from an organization does not automatically authorize testing systems owned or controlled by unrelated third parties.
 
@@ -233,16 +233,16 @@ Important considerations:
 They establish the operational rules, restrictions, and procedures that the testing team must follow.
 
 Typical elements include:
-- Permitted testing activities.    
-- Prohibited testing activities.    
-- Testing schedule.    
-- Testing methods.    
-- Operational restrictions.    
-- Emergency contacts.    
-- Communication procedures.    
-- Incident escalation procedures.    
-- Evidence-handling requirements.    
-- Conditions for pausing or stopping testing.    
+- Permitted testing activities. 
+- Prohibited testing activities. 
+- Testing schedule. 
+- Testing methods. 
+- Operational restrictions. 
+- Emergency contacts. 
+- Communication procedures. 
+- Incident escalation procedures. 
+- Evidence-handling requirements. 
+- Conditions for pausing or stopping testing. 
 
 The RoE helps prevent misunderstandings and reduces the risk of unintended disruption.
 
@@ -250,40 +250,40 @@ The RoE helps prevent misunderstandings and reduces the risk of unintended disru
 The tester should understand operational limitations and potential risks before testing begins.
 
 Examples:
-- Production environment restrictions.    
-- Testing time limitations.    
-- System availability requirements.    
-- Restrictions on destructive testing.    
-- Sensitive data handling requirements.    
-- Third-party service dependencies.    
-- Potential service disruption.    
-- Legal and regulatory requirements.    
+- Production environment restrictions. 
+- Testing time limitations. 
+- System availability requirements. 
+- Restrictions on destructive testing. 
+- Sensitive data handling requirements. 
+- Third-party service dependencies. 
+- Potential service disruption. 
+- Legal and regulatory requirements. 
 
 ### 4.7 Establishing Communication Procedures
 Clear communication between the organization and the testing team is essential.
 
 Important details include:
-- Primary point of contact.    
-- Technical point of contact.    
-- Emergency contact.    
-- Reporting procedures.    
-- Vulnerability escalation procedures.    
-- Incident notification process.    
-- Testing status updates.    
+- Primary point of contact. 
+- Technical point of contact. 
+- Emergency contact. 
+- Reporting procedures. 
+- Vulnerability escalation procedures. 
+- Incident notification process. 
+- Testing status updates. 
 
 ### 4.8 Planning the Assessment
 Assessment planning establishes how the penetration test will be organized and performed.
 
 It may include:
-- Assessment methodology.    
-- Testing approach.    
-- Required resources.    
-- Testing tools.    
-- Team responsibilities.    
-- Assessment timeline.    
-- Testing environment.    
-- Deliverables.    
-- Reporting requirements.    
+- Assessment methodology. 
+- Testing approach. 
+- Required resources. 
+- Testing tools. 
+- Team responsibilities. 
+- Assessment timeline. 
+- Testing environment. 
+- Deliverables. 
+- Reporting requirements. 
 
 ---
 
@@ -294,18 +294,24 @@ Several documents may be prepared or agreed upon before a penetration testing en
 A **Statement of Work (SOW)** describes the agreed services and work to be performed during the engagement.
 
 It may include:
-- Project objectives.    
-- Scope of work.    
-- Deliverables.    
-- Timeline.    
-- Responsibilities.    
-- Commercial terms.    
-- Acceptance criteria.    
+- Project objectives. 
+- Scope of work. 
+- Deliverables. 
+- Timeline. 
+- Responsibilities. 
+- Commercial terms. 
+- Acceptance criteria. 
 
 ### 5.2 Authorization Letter
 An authorization letter provides formal permission to conduct the agreed security assessment.
 
 It should identify the relevant organization, authorized testing party, assets, and permitted activities.
+
+The components mentioned in Authorization Letter are:
+- Relevant Organization.
+- Authorized Testing Party.
+- Assets.
+- Permitted Activities.
 
 ### 5.3 Rules of Engagement (RoE)
 The RoE document defines the operational boundaries and conditions under which testing is permitted.
@@ -314,24 +320,24 @@ The RoE document defines the operational boundaries and conditions under which t
 An assessment plan describes the planned testing activities and related requirements.
 
 It may include:
-- Assessment scope.    
-- Testing approach.    
-- Authorized personnel.    
-- Assessment schedule.    
-- Testing logistics.    
-- Data handling procedures.    
-- Incident handling procedures.    
+- Assessment scope. 
+- Testing approach. 
+- Authorized personnel. 
+- Assessment schedule. 
+- Testing logistics. 
+- Data handling procedures. 
+- Incident handling procedures. 
 
 ### 5.5 Non-Disclosure Agreement (NDA)
 A **Non-Disclosure Agreement (NDA)** establishes confidentiality obligations for information shared during an engagement.
 
 It may cover:
-- Sensitive business information.    
-- Customer information.    
-- Technical documentation.    
-- Security findings.    
-- Assessment evidence.    
-- Internal organizational information.    
+- Sensitive business information. 
+- Customer information. 
+- Technical documentation. 
+- Security findings. 
+- Assessment evidence. 
+- Internal organizational information. 
 
 **Note:** These documents serve different purposes. Their exact names, formats, and legal requirements depend on the engagement and applicable agreements.
 
@@ -345,64 +351,64 @@ Consider an organization that wants a penetration test of its e-commerce website
 The tester identifies that the website provides online shopping services.
 
 Its main business operations include:
-- Customer registration.    
-- Product browsing.    
-- Shopping cart management.    
-- Payment processing.    
-- Order tracking.    
-- Refund management.    
+- Customer registration. 
+- Product browsing. 
+- Shopping cart management. 
+- Payment processing. 
+- Order tracking. 
+- Refund management. 
 
 ### Step 2: Understand Business Logic
 The tester studies the rules controlling the application.
 
 Examples:
-- Customers should access only their own accounts.    
-- Payments must be validated before orders are confirmed.    
-- Customers must follow the defined refund policy.    
-- Administrators have additional privileges.    
-- Orders must follow the approved purchasing workflow.    
+- Customers should access only their own accounts. 
+- Payments must be validated before orders are confirmed. 
+- Customers must follow the defined refund policy. 
+- Administrators have additional privileges. 
+- Orders must follow the approved purchasing workflow. 
 
 ### Step 3: Understand Asset Functionality
 The tester identifies the available application features.
 
 Examples:
-- Login page.    
-- Registration page.    
-- Password reset.    
-- Product search.    
-- Shopping cart.    
-- Checkout page.    
-- Payment interface.    
-- Customer dashboard.    
-- Administrator dashboard.    
+- Login page. 
+- Registration page. 
+- Password reset. 
+- Product search. 
+- Shopping cart. 
+- Checkout page. 
+- Payment interface. 
+- Customer dashboard. 
+- Administrator dashboard. 
 
 ### Step 4: Define Assessment Objectives
 The organization wants to assess:
-- Authentication security.    
-- Authorization controls.    
-- Business logic security.    
-- Input validation.    
-- API security.    
-- Sensitive data exposure.    
+- Authentication security. 
+- Authorization controls. 
+- Business logic security. 
+- Input validation. 
+- API security. 
+- Sensitive data exposure. 
 
 ### Step 5: Define Scope
 The parties agree on:
-- Which website and APIs are included.    
-- Which environments are authorized.    
-- Which systems are excluded.    
-- Which testing activities are permitted.    
+- Which website and APIs are included. 
+- Which environments are authorized. 
+- Which systems are excluded. 
+- Which testing activities are permitted. 
 
 ### Step 6: Obtain Authorization
 The organization provides written permission for the agreed assessment.
 
 ### Step 7: Establish Rules of Engagement
 The parties agree on:
-- Testing schedule.    
-- Permitted techniques.    
-- Prohibited activities.    
-- Emergency contacts.    
-- Incident escalation procedures.    
-- Data handling requirements.    
+- Testing schedule. 
+- Permitted techniques. 
+- Prohibited activities. 
+- Emergency contacts. 
+- Incident escalation procedures. 
+- Data handling requirements. 
 
 ### Step 8: Plan the Assessment
 The testing team prepares its approach, assigns responsibilities, confirms resources, and establishes reporting requirements.
@@ -442,52 +448,52 @@ Understand the technical structure, technologies, architecture, and behavior of 
 Pre-Engagement is essential because it establishes the foundation of a professional penetration testing engagement.
 
 Its benefits include:
-- Clear understanding of business objectives.    
-- Better understanding of asset functionality.    
-- Identification of critical business operations.    
-- Proper assessment planning.    
-- Clearly defined scope and boundaries.    
-- Formal authorization for testing.    
-- Reduced risk of unintended disruption.    
-- Better coordination between the client and testing team.    
-- Protection of sensitive information.    
-- Clear testing expectations.    
-- More relevant findings and recommendations.    
-- Better quality assessment reports.    
+- Clear understanding of business objectives. 
+- Better understanding of asset functionality. 
+- Identification of critical business operations. 
+- Proper assessment planning. 
+- Clearly defined scope and boundaries. 
+- Formal authorization for testing. 
+- Reduced risk of unintended disruption. 
+- Better coordination between the client and testing team. 
+- Protection of sensitive information. 
+- Clear testing expectations. 
+- More relevant findings and recommendations. 
+- Better quality assessment reports. 
 
 Without proper Pre-Engagement, a penetration tester may misunderstand the target, test unauthorized assets, disrupt business operations, or deliver an assessment that does not meet the organization's requirements.
 
 ---
 
 ## 9. Common Mistakes to Avoid
-- Starting technical testing without written authorization.    
-- Assuming that permission to test one asset includes related third-party systems.    
-- Defining scope only through verbal communication.    
-- Ignoring out-of-scope assets.    
-- Failing to understand important business workflows.    
-- Ignoring user roles and access requirements.    
-- Conducting destructive testing without explicit permission.    
-- Ignoring production environment risks.    
-- Failing to establish emergency contacts.    
-- Collecting or retaining sensitive information without proper handling procedures.    
-- Continuing testing when the activity exceeds the agreed scope.    
-- Treating a suspected weakness as a confirmed vulnerability without validation.    
+- Starting technical testing without written authorization. 
+- Assuming that permission to test one asset includes related third-party systems. 
+- Defining scope only through verbal communication. 
+- Ignoring out-of-scope assets. 
+- Failing to understand important business workflows. 
+- Ignoring user roles and access requirements. 
+- Conducting destructive testing without explicit permission. 
+- Ignoring production environment risks. 
+- Failing to establish emergency contacts. 
+- Collecting or retaining sensitive information without proper handling procedures. 
+- Continuing testing when the activity exceeds the agreed scope. 
+- Treating a suspected weakness as a confirmed vulnerability without validation. 
 
 ---
 
 ## 10. Key Takeaways
-- Pre-Engagement is an important initial phase of a penetration testing engagement.    
-- Its primary focus in Class 04 was understanding the business logic and functionality of the asset.    
-- Business logic defines the rules and processes controlling how an application operates.    
-- Asset functionality describes the features and operations provided by the asset.    
-- Understanding user roles, workflows, and critical business operations helps identify important security requirements.    
-- Pre-Engagement also establishes objectives, scope, authorization, Rules of Engagement, constraints, and communication procedures.    
-- Written authorization is essential before conducting security testing.    
-- Scope defines what can and cannot be tested.    
-- Rules of Engagement establish the operational boundaries of the assessment.    
-- Assessment planning helps organize the testing activities.    
-- Pre-Engagement and Reconnaissance have different but complementary purposes.    
-- Proper Pre-Engagement helps ensure that penetration testing is authorized, controlled, and aligned with business objectives.    
+- Pre-Engagement is an important initial phase of a penetration testing engagement. 
+- Its primary focus is understanding the business logic and functionality of the asset. 
+- Business logic defines the rules and processes controlling how an application operates. 
+- Asset functionality describes the features and operations provided by the asset. 
+- Understanding user roles, workflows, and critical business operations helps identify important security requirements. 
+- Pre-Engagement also establishes objectives, scope, authorization, Rules of Engagement, constraints, and communication procedures. 
+- Written authorization is essential before conducting security testing. 
+- Scope defines what can and cannot be tested. 
+- Rules of Engagement establish the operational boundaries of the assessment. 
+- Assessment planning helps organize the testing activities. 
+- Pre-Engagement and Reconnaissance have different but complementary purposes. 
+- Proper Pre-Engagement helps ensure that penetration testing is authorized, controlled, and aligned with business objectives. 
 
 ---
 
@@ -515,17 +521,17 @@ Provides guidance for assessing web application and web service security.
 ---
 
 ## Note Information
-- **Topic:** Pre-Engagement    
-- **Course:** MasaudSec Academy – Ethical Hacking Fundamentals    
-- **Class:** 05    
-- **Primary Focus:** Business Logic and Functionality of the Asset    
-- **Category:** Offensive Security / Penetration Testing    
-- **Note Type:** Theoretical Reference Note    
-- **Publication Status:** Personal Learning Documentation – Not a Public Write-up    
+- **Topic:** Pre-Engagement 
+- **Course:** MasaudSec Academy – Ethical Hacking Fundamentals 
+- **Class:** 05 
+- **Primary Focus:** Business Logic and Functionality of the Asset 
+- **Category:** Offensive Security / Penetration Testing 
+- **Note Type:** Theoretical Reference Note 
+- **Publication Status:** Personal Learning Documentation – Not a Public Write-up 
 
 ---
 
-— 🦅 CYBER PHANTOM  
-🧠 Learn | Build | Protect  
-💻 Code | Secure | Defend  
+— 🦅 CYBER PHANTOM 
+🧠 Learn | Build | Protect 
+💻 Code | Secure | Defend 
 ☢️ Growth | Development | Empowerment
