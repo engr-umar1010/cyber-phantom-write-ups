@@ -58,9 +58,9 @@ Nmap sends specially crafted network packets and analyses the responses to gathe
 
 It is one of the most widely used tools in network discovery and Active Reconnaissance.
 
-**Official website:** [https://nmap.org/](https://nmap.org/) 
-**Official documentation:** [https://nmap.org/book/man.html](https://nmap.org/book/man.html) 
-**Official reference guide:** [https://nmap.org/book/man.html](https://nmap.org/book/man.html)
+**Official website:** [https://nmap.org/](https://nmap.org/)  
+**Official documentation:** [https://nmap.org/book/man.html](https://nmap.org/book/man.html)  
+**Official reference guide:** [https://nmap.org/book/man.html](https://nmap.org/book/man.html)  
 
 ### 4.1 What Can Nmap Do?
 Nmap can help identify:
