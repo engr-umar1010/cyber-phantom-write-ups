@@ -227,10 +227,14 @@ The general Zenmap scanning workflow is:
 10. Scans must only be performed against authorized targets.
 ---
 ## 9. References
-1. Zenmap Official Website: [https://nmap.org/zenmap/](https://nmap.org/zenmap/) 
-2. Zenmap Official Documentation: [https://nmap.org/book/zenmap.html](https://nmap.org/book/zenmap.html) 
-3. Nmap Official Website: [https://nmap.org/](https://nmap.org/) 
-4. Nmap Reference Guide: [https://nmap.org/book/man.html](https://nmap.org/book/man.html)
+1. Zenmap Official Website:  
+   [https://nmap.org/zenmap/](https://nmap.org/zenmap/)  
+2. Zenmap Official Documentation:  
+   [https://nmap.org/book/zenmap.html](https://nmap.org/book/zenmap.html)  
+3. Nmap Official Website:  
+   [https://nmap.org/](https://nmap.org/)  
+4. Nmap Reference Guide:  
+   [https://nmap.org/book/man.html](https://nmap.org/book/man.html)  
 ---
 — 🦅 CYBER PHANTOM  
 🧠 Learn | Build | Protect  
